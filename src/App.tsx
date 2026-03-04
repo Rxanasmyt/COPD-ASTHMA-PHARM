@@ -78,7 +78,7 @@ type Stats = {
 };
 
 // --- AI Logic ---
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || '' });
+const ai = new GoogleGenAI({ apiKey: "AIzaSyDM2kf6435Vlefv7h8ikuOnl7OHkLCBI-c" });
 
 const AiConsultant = ({ record, onClose }: { record: any, onClose: () => void }) => {
   const [loading, setLoading] = useState(false);
